@@ -63,7 +63,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['checkout'])) {
                 
                 echo "<h3 style='text-align: right; margin-top: 20px; color: #1a4055;'>Σύνολο Πληρωμής: <span style='color: #5c9bc0; font-size: 24px;'>" . number_format($total_price, 2) . " €</span></h3>";
                 
-                // Το κουμπί τώρα είναι μέσα σε φόρμα για να στείλει το αίτημα
+                
                 echo "<form method='POST' action='cart.php' style='background: transparent; box-shadow: none; padding: 0;'>";
                 echo "<button type='submit' name='checkout' style='width: 100%; font-size: 18px;'>Ολοκλήρωση Παραγγελίας</button>";
                 echo "</form>";

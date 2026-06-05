@@ -4,7 +4,7 @@ session_start();
 $success_message = "";
 $error_message = "";
 
-// Ελέγχουμε αν πατήθηκε το κουμπί της φόρμας
+
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     // ΕΛΕΓΧΟΣ: Είναι ο χρήστης συνδεδεμένος;
     if (!isset($_SESSION['user_name'])) {
@@ -80,12 +80,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <textarea name="message" rows="5" required></textarea><br><br>
             
             <?php 
-            // Έξυπνο Κουμπί: Αλλάζει συμπεριφορά αν δεν είσαι συνδεδεμένος
+            
             if (!isset($_SESSION['user_name'])) {
-                // Κουμπί που πετάει το σφάλμα κατευθείαν στην οθόνη (Alert)
+                
                 echo "<button type='button' onclick=\"alert('ΣΦΑΛΜΑ: Πρέπει να είστε συνδεδεμένοι ως πελάτης για να μας στείλετε μήνυμα!');\" style='width: 100%; background-color: #888;'>Αποστολή Μηνύματος</button>";
             } else {
-                // Κανονικό κουμπί αποστολής (Submit)
+                /)
                 echo "<button type='submit' style='width: 100%;'>Αποστολή Μηνύματος</button>";
             }
             ?>
@@ -94,6 +94,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 </main>
 
 <footer>
+
     <p>&copy; 2026 Βιβλιοπωλείο το Κεντρί </p>
 </footer>
 </body>
