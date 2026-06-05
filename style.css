@@ -1,0 +1,224 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.8;
+    margin: 0;
+    padding: 0;
+    background-color: #eef07b;
+}
+
+
+main {
+    padding: 40px;
+    max-width: 1100px;
+    margin: 30px auto;
+    background: #e7d06b; 
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+
+header {
+    background: #babd0f;
+    color: #ee710b;      
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); 
+    border-bottom: 4px solid #eef08b; 
+}
+
+header h1 {
+    margin: 10px 0 20px 0;
+    color: #d65c15; 
+    font-size: 28px;
+}
+
+nav ul {
+    padding: 0;
+    list-style: none;
+    background: transparent; 
+    margin: 0;
+}
+
+nav li {
+    display: inline;
+    margin: 0 5px;
+}
+
+nav a {
+    color: #979916;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 20px; 
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+nav a:hover {
+    background-color: #8caec7; 
+    color: #ffffff;
+}
+
+
+.user-bar {
+    background-color: rgba(255, 255, 255, 0.4); 
+    border: 1px solid #c2a503;
+    color: #1a4055;
+    padding: 10px 20px;
+    margin-top: 20px;
+    border-radius: 30px; 
+    font-weight: bold;
+    display: inline-block; 
+    font-size: 14px;
+}
+
+.user-bar a {
+    color: #1a4055;
+    text-decoration: none;
+    margin: 0 5px;
+    border-bottom: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.user-bar a:hover {
+    border-bottom: 1px solid #1a4055; 
+    background: transparent;
+}
+
+
+.product {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 25px;
+    border: 1px solid #f5e44e;
+    background: #f0f7fc; 
+    padding: 20px;
+    border-radius: 10px;
+    
+   
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.product:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+    border-color: #5c9bc0;
+}
+
+.product-image {
+    width: 160px;
+    height: auto;
+    margin-right: 30px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.product-details h2 {
+    margin-top: 0;
+}
+
+.product-details p {
+    color: #3b6b88;
+}
+
+
+.latest img {
+    margin: 10px 15px;
+    height: auto;
+    width: 300px;
+    display: inline-block;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.about img {
+    display: block;
+    margin: 20px auto;
+    height: auto;
+    width: 100%;
+    max-width: 700px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.about, .social {
+    text-align: center;
+    padding: 20px;
+}
+
+.about ul, .social ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.social ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social i {
+    font-size: 24px;
+    margin-right: 8px;
+}
+
+.fa-facebook { color: #1877F2; }
+.fa-instagram { color: #E4405F; }
+.fa-x-twitter { color: #3b6b88; }
+
+
+form {
+    max-width: 400px;
+    margin: 20px auto;
+    text-align: left;
+    background: #a0a13d; 
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #b3d1e6;
+    border-radius: 5px;
+    background-color: #ffffff; 
+}
+
+input:focus, textarea:focus {
+    border-color: #5c9bc0;
+    outline: none;
+    background-color: #fdfdfd;
+}
+
+button {
+    background-color: #53ce35;
+    color: white;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #2f5d77;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+
+footer {
+    padding: 30px;
+    text-align: center;
+    background-color: #92ac1e;
+    color: #c05125;
+    margin-top: 40px;
+    font-weight: bold;
+}
